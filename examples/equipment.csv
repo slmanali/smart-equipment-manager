@@ -1,0 +1,5 @@
+SEM_CSV,1
+EQUIPMENT,sensor,SEN-001,Temperature Sensor,Production Line A,2025-01-15,available,C,0.20000000000000001,true
+MAINTENANCE,SEN-001,2025-04-10,A. Petrov,Calibration and battery check,135
+EQUIPMENT,vehicle,VEH-001,Warehouse Forklift,Main Warehouse,2024-11-03,in-use,FL-042,18500,electric
+EQUIPMENT,power-tool,TOOL-001,Cordless Drill,Workshop 2,2025-02-01,available,850,true,
